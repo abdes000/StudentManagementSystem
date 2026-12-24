@@ -1,0 +1,22 @@
+$kind: http-request
+name: New Request
+url: http://127.0.0.1:3000/api/students/6b2cb79f6d46aae62a5fc718
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"rollNo\": \"501\",\r
+
+    \  \"name\": \"Asha\",\r
+
+    \  \"branch\": \"CSE\",\r
+
+    \  \"marks\": 100\r
+
+    }\r\n"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_03ai}}"
+order: 5000
